@@ -15,25 +15,26 @@
 </head>
 <body>
     <h1>PT Track Gizlilik Politikası</h1>
-    <p class="updated"><strong>Son güncelleme:</strong> 27 Ekim 2026</p>
+    <p class="updated"><strong>Son güncelleme:</strong> 22 Kasım 2026</p>
 
-    <p>PT Track, kişisel antrenörlerin üye, ders paketi ve tahsilat kayıtlarını yönetmesine yardımcı olur. Bu politika, uygulamanın hangi verileri neden işlediğini ve kullanıcıların bu veriler üzerindeki haklarını açıklar.</p>
+    <p>PT Track, kişisel antrenörlerin üye, ders paketi, haftalık ders planı ve tahsilat kayıtlarını yönetmesine yardımcı olur. Bu politika, uygulamanın hangi verileri neden işlediğini ve kullanıcıların bu veriler üzerindeki haklarını açıklar.</p>
 
     <h2>1. İşlenen veriler</h2>
     <ul>
         <li><strong>Hesap verileri:</strong> E-posta adresi, Firebase kullanıcı kimliği ve isteğe bağlı profil adı.</li>
         <li><strong>Antrenör tarafından girilen üye verileri:</strong> Üye adı, isteğe bağlı telefon numarası, salon/online bilgisi, başlangıç tarihi, kalan ders bakiyesi, paket ve tahsilat tutarları, işlem geçmişi ve serbest metin notları.</li>
-        <li><strong>Yerel tercihler:</strong> Tema, onboarding durumu, değerlendirme istemi sayaçları, kullanıcı isterse hatırlanan e-posta adresi ve günlük hatırlatma tercihi.</li>
+        <li><strong>Haftalık ders planı:</strong> Antrenörün Plan ekranında girdiği ders tarihi, saati ve isteğe bağlı süresi; dersin durumu (planlandı, yapıldı, gelmedi, geç iptal), haftanın kesinleştirilip kesinleştirilmediği ve bu ders için paketten ders düşülüp düşülmediği. Plan kayıtları üyeye kayıt kimliğiyle bağlanır; üye adı veya telefon numarası bu kayıtlarda ayrıca tutulmaz.</li>
+        <li><strong>Yerel tercihler:</strong> Tema, onboarding durumu, değerlendirme istemi sayaçları, kullanıcı isterse hatırlanan e-posta adresi, günlük hatırlatma tercihi, Plan ekranının kullanılıp kullanılmadığı ve haftalık planın hangi haftalar için gönderildiği.</li>
         <li><strong>Kullanım bilgisi:</strong> Uygulamayı en son kullandığınız zaman, uygulamayı kullandığınız gün sayısı, uygulama sürümü ve platform (iOS/Android). Bu bilgi hesabınızla ilişkilidir; uygulamayı iyileştirmek, destek vermek ve hangi sürümlerin kullanıldığını görmek için tutulur. Üye verisi, konum, cihaz kimliği veya reklam kimliği içermez.</li>
     </ul>
     <p>Uygulama kredi kartı veya banka hesabı bilgisi istemez ve saklamaz. PT Track reklam, reklam takibi veya üçüncü taraf davranış analitiği kullanmaz. Kullanım bilgisi yalnızca PT Track'in kendi Firebase veritabanında tutulur ve üçüncü taraflarla paylaşılmaz.</p>
     <p>Serbest metin notlarına sağlık veya sakatlık bilgisi yazılabilir. Antrenörler yalnızca hizmet için gerekli verileri girmeli; üyelerini uygun şekilde bilgilendirmekten ve gerekli hukuki dayanağı sağlamaktan sorumludur.</p>
 
     <h2>2. Kullanım amaçları</h2>
-    <p>Veriler; hesabı doğrulamak, cihazlar arasında senkronizasyon sağlamak, üye ve ders bakiyelerini göstermek, ödemeleri takip etmek, rapor üretmek ve uygulamanın güvenli çalışmasını sağlamak için kullanılır. Kullanıcı günlük hatırlatmaları açıkça etkinleştirirse cihazda içerik olarak üye adı, kişi sayısı veya tutar göstermeyen genel ders ve tahsilat hatırlatmaları planlanır.</p>
+    <p>Veriler; hesabı doğrulamak, cihazlar arasında senkronizasyon sağlamak, üye ve ders bakiyelerini göstermek, haftalık ders planını yönetmek, ödemeleri takip etmek, rapor üretmek ve uygulamanın güvenli çalışmasını sağlamak için kullanılır. Kullanıcı günlük hatırlatmaları açıkça etkinleştirirse cihazda içerik olarak üye adı, kişi sayısı veya tutar göstermeyen genel ders ve tahsilat hatırlatmaları planlanır; Plan ekranını kullanan antrenörlere aynı koşulla pazar akşamı yine üye bilgisi içermeyen bir haftalık plan hatırlatması planlanır.</p>
 
     <h2>3. Hizmet sağlayıcılar</h2>
-    <p>Hesap ve uygulama verileri Google Firebase Authentication ve Cloud Firestore üzerinden işlenir. Uygulama güncellemeleri Expo altyapısı üzerinden sağlanabilir. Bu sağlayıcılar verileri kendi güvenlik ve gizlilik koşulları kapsamında, uygulama işlevlerini sunmak amacıyla işler. Üye kartındaki WhatsApp butonu yalnızca antrenör dokunduğunda, üyenin telefon numarası ve hazır mesajla WhatsApp'ı açar; PT Track WhatsApp'a otomatik veri göndermez.</p>
+    <p>Hesap ve uygulama verileri Google Firebase Authentication ve Cloud Firestore üzerinden işlenir. Uygulama güncellemeleri Expo altyapısı üzerinden sağlanabilir. Bu sağlayıcılar verileri kendi güvenlik ve gizlilik koşulları kapsamında, uygulama işlevlerini sunmak amacıyla işler. Üye kartındaki ve Plan ekranındaki WhatsApp butonları yalnızca antrenör dokunduğunda, üyenin telefon numarası ve hazır mesajla WhatsApp'ı açar; Plan ekranındaki mesaj üyenin adını ve o haftanın ders gün ve saatlerini içerebilir. Mesaj, antrenör WhatsApp'ta göndermedikçe iletilmez; PT Track WhatsApp'a otomatik veri göndermez.</p>
 
     <h2>4. Güvenlik</h2>
     <ul>
@@ -44,7 +45,7 @@
     <p>Hiçbir elektronik sistem mutlak güvenlik garantisi veremez.</p>
 
     <h2>5. Saklama ve silme</h2>
-    <p>Bulut verileri hesap açık olduğu sürece veya kullanıcı silene kadar tutulur. Kullanıcı, uygulamadaki <strong>Hesabı Kalıcı Olarak Sil</strong> seçeneğiyle hesabının ve ilişkili üye kayıtlarının silinmesini başlatabilir. Silme tamamlandığında PT Track'e ait yerel hesap verileri ve planlanmış bildirimler de temizlenir. Hizmet sağlayıcıların güvenlik kayıtları veya yedekleri, kendi sınırlı saklama süreleri boyunca mevcut olabilir.</p>
+    <p>Bulut verileri hesap açık olduğu sürece veya kullanıcı silene kadar tutulur. Kullanıcı, uygulamadaki <strong>Hesabı Kalıcı Olarak Sil</strong> seçeneğiyle hesabının, ilişkili üye kayıtlarının, haftalık plan kayıtlarının ve kullanım bilgisinin silinmesini başlatabilir. Bir üye kalıcı olarak silindiğinde o üyeye ait plan kayıtları da silinir. Silme tamamlandığında PT Track'e ait yerel hesap verileri ve planlanmış bildirimler de temizlenir. Hizmet sağlayıcıların güvenlik kayıtları veya yedekleri, kendi sınırlı saklama süreleri boyunca mevcut olabilir.</p>
 
     <h2>6. Kullanıcı hakları</h2>
     <p>Kullanıcılar yürürlükteki mevzuat kapsamında verilerine erişme, düzeltme, silme, işlemeyi kısıtlama ve veri taşınabilirliği talebinde bulunabilir. Üyelerine ait verileri PT Track'e giren antrenörler, bu kişilerin taleplerini de kendi yasal yükümlülükleri kapsamında ele almalıdır.</p>
