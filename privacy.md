@@ -1,6 +1,6 @@
 # PT Track Gizlilik Politikası
 
-**Son güncelleme:** 22 Kasım 2026
+**Son güncelleme:** 21 Aralık 2026
 
 PT Track, kişisel antrenörlerin üye, ders paketi, haftalık ders planı ve tahsilat kayıtlarını yönetmesine yardımcı olur. Bu politika, uygulamanın hangi verileri neden işlediğini ve kullanıcıların bu veriler üzerindeki haklarını açıklar.
 
@@ -9,7 +9,8 @@ PT Track, kişisel antrenörlerin üye, ders paketi, haftalık ders planı ve ta
 - **Hesap verileri:** E-posta adresi, Firebase kullanıcı kimliği ve isteğe bağlı profil adı.
 - **Antrenör tarafından girilen üye verileri:** Üye adı, isteğe bağlı telefon numarası, salon/online bilgisi, başlangıç tarihi, kalan ders bakiyesi, paket tutarı, tahsilat tutarı, işlem geçmişi ve serbest metin notları.
 - **Haftalık ders planı:** Antrenörün Plan ekranında girdiği ders tarihi, saati ve isteğe bağlı süresi; dersin durumu (planlandı, yapıldı, gelmedi, geç iptal), haftanın kesinleştirilip kesinleştirilmediği ve bu ders için paketten ders düşülüp düşülmediği. Plan kayıtları üyeye kayıt kimliğiyle bağlanır; üye adı veya telefon numarası bu kayıtlarda ayrıca tutulmaz.
-- **Yerel tercihler:** Tema, onboarding durumu, değerlendirme istemi sayaçları, kullanıcı isterse hatırlanan e-posta adresi, günlük hatırlatma tercihi, Plan ekranının kullanılıp kullanılmadığı ve haftalık planın hangi haftalar için gönderildiği.
+- **Yerel tercihler:** Tema, onboarding durumu, değerlendirme istemi sayaçları, günlük hatırlatma tercihi, Plan ekranının kullanılıp kullanılmadığı ve haftalık planın hangi haftalar için gönderildiği.
+- **Oturum bilgisi** giriş ekranındaki “Bu cihazda oturumumu açık tut” seçeneği açıkken mobil cihazın güvenli deposuna veya web tarayıcısının yerel depolama alanına kaydedilir. Bu seçenek mobil uygulamada varsayılan olarak açıktır. Kapatılırsa oturum bilgisi yalnızca bellekte tutulur.
 - **Kullanım bilgisi:** Uygulamayı en son kullandığınız zaman, uygulamayı kullandığınız gün sayısı, uygulama sürümü ve platform (iOS/Android). Bu bilgi hesabınızla ilişkilidir; uygulamayı iyileştirmek, destek vermek ve hangi sürümlerin kullanıldığını görmek için tutulur. Üye verisi, konum, cihaz kimliği veya reklam kimliği içermez.
 
 Uygulama kredi kartı veya banka hesabı bilgisi istemez ve saklamaz. PT Track reklam, reklam takibi veya üçüncü taraf davranış analitiği kullanmaz. Kullanım bilgisi yalnızca PT Track'in kendi Firebase veritabanında tutulur ve üçüncü taraflarla paylaşılmaz.
